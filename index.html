@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Архив Сомертона · Tamám Shud (1948–2022)</title>
+    <meta
+      name="description"
+      content="Интерактивная хронология дела Человека из Сомертона (Tamám Shud, 1948–2022): прокручиваемая лента событий, всплывающие архивные дела, каталог улик, разбор шифра и ДНК Карла Уэбба."
+    />
+    <meta property="og:title" content="Архив Сомертона · Tamám Shud (1948–2022)" />
+    <meta
+      property="og:description"
+      content="Интерактивная хронология и документальный архив одного из самых загадочных нераскрытых дел XX века."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=IBM+Plex+Mono:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="src/styles/main.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Перейти к содержанию</a>
+
+    <!-- Однострочная шапка (3 зоны: бренд · навигация · главное действие) -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="/index.html" class="brand-mark">Архив Сомертона</a>
+
+        <nav class="primary-nav" aria-label="Разделы архива">
+          <a href="/index.html" class="nav-link is-active" aria-current="page">Хронология</a>
+          <a href="/evidence.html" class="nav-link">Улики</a>
+          <a href="/cipher.html" class="nav-link">Шифр</a>
+          <a href="/theories.html" class="nav-link">Версии и ДНК</a>
+        </nav>
+
+        <div class="header-cta">
+          <button type="button" id="open-first-event-btn" class="btn btn-primary">
+            Открыть хронику
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- Главный редакторский разворот -->
+      <section class="hero-section">
+        <div class="container">
+          <div class="hero-grid">
+            <div class="hero-copy">
+              <div class="kicker-line tabular">
+                <span>Дело № 1948-SA</span>
+                <span class="kicker-sep" aria-hidden="true">·</span>
+                <span>Аделаида, Южная Австралия</span>
+                <span class="kicker-sep" aria-hidden="true">·</span>
+                <span>1948–2022</span>
+              </div>
+
+              <h1 class="display-title">Человек из Сомертона: «Tamám Shud»</h1>
+
+              <p class="prose-lead drop-cap">
+                Рано утром 1 декабря 1948 года на песке пляжа Сомертон-Парк нашли
+                безупречно одетого мужчину. С его одежды были срезаны все фабричные
+                ярлыки, а в потайном кармане брюк лежал скрученный обрывок страницы с
+                персидскими словами «Tamám Shud» — «Конец». Даже спустя семь
+                десятилетий, после возможной ДНК-идентификации Карла Уэбба в 2022 году,
+                причина смерти и подлинный смысл пятистрочного шифра остаются открытыми.
+              </p>
+
+              <div class="hero-actions">
+                <a href="#timeline-section" class="btn btn-primary">К интерактивной ленте</a>
+                <a href="/cipher.html" class="btn btn-secondary">Разобрать шифр книги</a>
+              </div>
+            </div>
+
+            <figure class="hero-figure">
+              <div class="media-frame">
+                <img
+                  src="/src/assets/images/somerton_beach_1948_1796286200210.jpg"
+                  alt="Пляж Сомертон-Парк и каменный парапет в утреннем свете, Южная Австралия, декабрь 1948 года"
+                  referrerpolicy="no-referrer"
+                  onerror="this.parentElement.classList.add('is-broken')"
+                />
+                <div class="media-fallback">Архивное фото · Пляж Сомертон-Парк, 1948</div>
+              </div>
+              <figcaption class="figure-caption">
+                Илл. 1 — Каменный парапет на пляже Сомертон-Парк в утреннем свете. Именно
+                возле такой стенки 1 декабря 1948 года в 06:30 обнаружили тело неизвестного.
+              </figcaption>
+            </figure>
+          </div>
+
+          <!-- Полоса ключевых фактов досье -->
+          <div class="dossier-strip" aria-label="Ключевые показатели дела">
+            <div class="dossier-cell">
+              <div class="dossier-label">Дата обнаружения</div>
+              <div class="dossier-value tabular">01.12.1948</div>
+              <div class="dossier-note">06:30 утра, пляж Сомертон-Парк</div>
+            </div>
+            <div class="dossier-cell">
+              <div class="dossier-label">Главная улика</div>
+              <div class="dossier-value">«Tamám Shud»</div>
+              <div class="dossier-note">Вырванная строка из «Рубайята» 1941 г.</div>
+            </div>
+            <div class="dossier-cell">
+              <div class="dossier-label">Прорыв генеалогии ДНК</div>
+              <div class="dossier-value tabular">26.07.2022</div>
+              <div class="dossier-note">Установлено имя: Чарльз «Карл» Уэбб</div>
+            </div>
+            <div class="dossier-cell">
+              <div class="dossier-label">Причина смерти</div>
+              <div class="dossier-value">Не установлена</div>
+              <div class="dossier-note">Подозрение на быстро распадающийся яд</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Интерактивная горизонтально прокручиваемая хронология -->
+      <section id="timeline-section" class="timeline-section" aria-labelledby="timeline-heading">
+        <div class="container">
+          <div class="section-header-row">
+            <div>
+              <div class="kicker-line tabular">
+                <span>Интерактивная хроника</span>
+                <span class="kicker-sep" aria-hidden="true">·</span>
+                <span>10 ключевых дат</span>
+              </div>
+              <h2 id="timeline-heading" class="section-heading">
+                Прокрутите ленту времени и откройте материалы любого эпизода
+              </h2>
+            </div>
+          </div>
+
+          <!-- Панель фильтрации и кнопок прокрутки -->
+          <div class="timeline-toolbar">
+            <div class="filter-group" role="group" aria-label="Фильтр по периодам дела">
+              <button
+                type="button"
+                class="filter-tab is-active"
+                data-era-filter="all"
+                aria-pressed="true"
+              >
+                Все события
+              </button>
+              <button
+                type="button"
+                class="filter-tab"
+                data-era-filter="1948"
+                aria-pressed="false"
+              >
+                1948 · Находка
+              </button>
+              <button
+                type="button"
+                class="filter-tab"
+                data-era-filter="1949"
+                aria-pressed="false"
+              >
+                1949 · Следствие и шифр
+              </button>
+              <button
+                type="button"
+                class="filter-tab"
+                data-era-filter="1953-2013"
+                aria-pressed="false"
+              >
+                1958–2013 · Новые улики
+              </button>
+              <button
+                type="button"
+                class="filter-tab"
+                data-era-filter="2021-2022"
+                aria-pressed="false"
+              >
+                2021–2022 · ДНК и имя
+              </button>
+            </div>
+
+            <div class="scroll-controls">
+              <span id="timeline-counter" class="timeline-counter tabular">Событий: 10 из 10</span>
+              <button
+                type="button"
+                id="timeline-prev"
+                class="btn btn-secondary btn-icon"
+                aria-label="Прокрутить ленту влево"
+              >
+                ←
+              </button>
+              <button
+                type="button"
+                id="timeline-next"
+                class="btn btn-secondary btn-icon"
+                aria-label="Прокрутить ленту вправо"
+              >
+                →
+              </button>
+            </div>
+          </div>
+
+          <!-- Индикатор горизонтальной прокрутки -->
+          <div class="timeline-progress-wrap">
+            <div
+              id="timeline-progress-track"
+              class="timeline-progress-track"
+              title="Нажмите для перехода по шкале времени"
+            >
+              <div id="timeline-progress-fill" class="timeline-progress-fill"></div>
+            </div>
+            <span class="timeline-hint">Колесо мыши, перетаскивание или стрелки</span>
+          </div>
+
+          <!-- Горизонтальная лента карточек (динамически наполняется из JS) -->
+          <div id="timeline-viewport" class="timeline-viewport" aria-label="Лента событий дела">
+            <div id="timeline-track" class="timeline-track"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Цитата и навигация по остальным HTML-страницам архива -->
+      <section class="editorial-band">
+        <div class="container">
+          <blockquote class="pull-quote-block">
+            <p class="pull-quote-text">
+              «Tamám Shud — это не просто точка в конце стихотворения Омара Хайяма. Это
+              единственное послание, которое человек со срезанными этикетками оставил
+              следующим за ним сыщикам».
+            </p>
+            <footer class="pull-quote-source">Архив расследования Южной Австралии · 1949</footer>
+          </blockquote>
+
+          <div class="archive-directory" aria-label="Дополнительные страницы архива">
+            <a href="/evidence.html" class="directory-card">
+              <div>
+                <div class="directory-index tabular">Страница 02 · Опись</div>
+                <h3 class="directory-title">Вещественные доказательства</h3>
+                <p class="directory-desc">
+                  Подробный каталог предметов: коричневый чемодан, нить Barbour,
+                  срезанные ярлыки, сигареты Kensitas и заключение токсикологии.
+                </p>
+              </div>
+              <span class="directory-link-label">Перейти к каталогу улик →</span>
+            </a>
+
+            <a href="/cipher.html" class="directory-card">
+              <div>
+                <div class="directory-index tabular">Страница 03 · Криптография</div>
+                <h3 class="directory-title">Шифр «Рубайята»</h3>
+                <p class="directory-desc">
+                  Интерактивный разбор пяти строк заглавных букв, зачёркнутой второй
+                  строки, частотности символов и сопоставления изданий 1941 года.
+                </p>
+              </div>
+              <span class="directory-link-label">Открыть инспектор шифра →</span>
+            </a>
+
+            <a href="/theories.html" class="directory-card">
+              <div>
+                <div class="directory-index tabular">Страница 04 · Гипотезы</div>
+                <h3 class="directory-title">Джестин, версии и ДНК Карла Уэбба</h3>
+                <p class="directory-desc">
+                  Разбор шпионской версии, истории медсестры Джессики Томсон и итогов
+                  судебной генетической генеалогии 2022 года.
+                </p>
+              </div>
+              <span class="directory-link-label">Изучить версии и итоги ДНК →</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Всплывающее окно (Modal Popup) для детального просмотра каждого события -->
+    <div
+      id="event-modal-backdrop"
+      class="modal-backdrop"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-title"
+      aria-hidden="true"
+    >
+      <div id="event-modal-dialog" class="modal-dialog">
+        <div class="modal-header">
+          <div>
+            <div id="modal-kicker" class="modal-kicker tabular"></div>
+            <h2 id="modal-title" class="modal-title"></h2>
+          </div>
+          <button
+            type="button"
+            id="modal-close-btn"
+            class="modal-close"
+            aria-label="Закрыть окно"
+          >
+            ✕
+          </button>
+        </div>
+
+        <div class="modal-body">
+          <div id="modal-media-wrap"></div>
+          <div id="modal-paragraphs" class="modal-paragraphs"></div>
+          <blockquote id="modal-quote" class="modal-quote"></blockquote>
+          <div id="modal-facts" class="modal-facts"></div>
+        </div>
+
+        <div class="modal-footer">
+          <button type="button" id="modal-prev-event" class="btn btn-secondary">
+            ← Предыдущая дата
+          </button>
+          <button type="button" id="modal-next-event" class="btn btn-primary">
+            Следующая дата →
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span>Документальный веб-архив · Дело Человека из Сомертона (1948–2022)</span>
+        <nav class="footer-links" aria-label="Навигация в подвале">
+          <a href="/index.html">Хронология</a>
+          <a href="/evidence.html">Улики</a>
+          <a href="/cipher.html">Шифр</a>
+          <a href="/theories.html">Версии и ДНК</a>
+        </nav>
+      </div>
+    </footer>
+
+    <script type="module" src="src/scripts/timeline.js"></script>
+  </body>
+</html>

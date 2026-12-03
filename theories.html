@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Версии и ДНК Карла Уэбба · Архив Сомертона</title>
+    <meta
+      name="description"
+      content="Гипотезы по делу Человека из Сомертона: история медсестры Джессики Томсон («Джестин»), шпионская версия и прорыв ДНК-генеалогии 2022 года (Карл Уэбб)."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=IBM+Plex+Mono:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="src/styles/main.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Перейти к версиям расследования</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="/index.html" class="brand-mark">Архив Сомертона</a>
+
+        <nav class="primary-nav" aria-label="Разделы архива">
+          <a href="/index.html" class="nav-link">Хронология</a>
+          <a href="/evidence.html" class="nav-link">Улики</a>
+          <a href="/cipher.html" class="nav-link">Шифр</a>
+          <a href="/theories.html" class="nav-link is-active" aria-current="page">Версии и ДНК</a>
+        </nav>
+
+        <div class="header-cta">
+          <a href="/index.html#timeline-section" class="btn btn-primary">К хронологии</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="page-intro">
+        <div class="container">
+          <div class="kicker-line tabular">
+            <span>Страница 04</span>
+            <span class="kicker-sep" aria-hidden="true">·</span>
+            <span>Гипотезы и итоги ДНК</span>
+            <span class="kicker-sep" aria-hidden="true">·</span>
+            <span>1948–2022</span>
+          </div>
+          <h1 class="display-title">Карл Уэбб, «Джестин» и незакрытые вопросы</h1>
+          <p class="prose-lead">
+            Идентификация останков через судебную генетическую генеалогию в 2022 году
+            назвала имя погибшего — Чарльз «Карл» Уэбб. Однако она лишь подчеркнула,
+            сколько ключевых деталей ночи 30 ноября 1948 года по-прежнему не имеют
+            доказанного объяснения.
+          </p>
+        </div>
+      </section>
+
+      <section class="content-section">
+        <div class="container">
+          <div class="theory-tabs" role="group" aria-label="Выбор гипотезы для анализа">
+            <button
+              type="button"
+              class="filter-tab is-active"
+              data-theory-key="webb"
+              aria-pressed="true"
+            >
+              Карл Уэбб и ДНК-2022
+            </button>
+            <button
+              type="button"
+              class="filter-tab"
+              data-theory-key="jestyn"
+              aria-pressed="false"
+            >
+              Джессика Томсон («Джестин»)
+            </button>
+            <button
+              type="button"
+              class="filter-tab"
+              data-theory-key="espionage"
+              aria-pressed="false"
+            >
+              Шпионская версия 1948 года
+            </button>
+            <button
+              type="button"
+              class="filter-tab"
+              data-theory-key="unresolved"
+              aria-pressed="false"
+            >
+              Что осталось открытым
+            </button>
+          </div>
+
+          <div id="theory-detail-panel" class="theory-panel"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span>Документальный веб-архив · Дело Человека из Сомертона (1948–2022)</span>
+        <nav class="footer-links" aria-label="Навигация в подвале">
+          <a href="/index.html">Хронология</a>
+          <a href="/evidence.html">Улики</a>
+          <a href="/cipher.html">Шифр</a>
+          <a href="/theories.html">Версии и ДНК</a>
+        </nav>
+      </div>
+    </footer>
+
+    <script type="module" src="src/scripts/theories.js"></script>
+  </body>
+</html>
